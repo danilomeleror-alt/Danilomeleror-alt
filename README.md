@@ -57,6 +57,22 @@ Me chamo Danilo Melero Rodrigues, tenho 20 anos e sou natural de SP - Guarulhos.
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
+<img
+    align = 'left'
+    alt = 'SQL'
+    title = 'SQL'
+    width = '30px'
+    Style = 'padding-right: 10px;'
+    src = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+/>
+<img
+    align = 'left'
+    alt = 'SQL'
+    title = 'SQL'
+    width = '30px'
+    Style = 'padding-right: 10px;'
+    src = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+/>
 
 <br/>
 <br/>
